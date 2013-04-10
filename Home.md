@@ -26,3 +26,21 @@ I believe the same thing should be applied to muning-cgi-graph as well.
     
          if (! &verify_parameters ($dom, $host, $serv, $scale)) {
 
+
+# MySQL graphs do not appear on my munin-node which has MySQL installed
+
+Try running
+
+    /usr/share/munin/plugins/mysql_ autoconf
+
+which asks the mysql plugin to suggest whether it can be run on this node.
+
+## Missing dependency Cache::Cache
+
+Run
+
+    apt-get install libcache-cache-perl
+
+## no (DBI connect('mysql;mysql_connect_timeout=5','root',...) failed: Access denied for user
+
+See http://www.mbrando.com/2007/08/06/how-to-get-your-mysql-munin-graphs-working/
