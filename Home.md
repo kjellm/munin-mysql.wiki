@@ -29,6 +29,8 @@ I believe the same thing should be applied to muning-cgi-graph as well.
 
 # MySQL graphs do not appear on my munin-node which has MySQL installed
 
+_This might be a problem for old versions of the plugin, the newest version have no depency on Cache::Cache_
+
 Try running
 
     /usr/share/munin/plugins/mysql_ autoconf
