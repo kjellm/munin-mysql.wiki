@@ -4,7 +4,7 @@
 
 From willt (see issue #43)
 
-Just filed a bug repot at munin: http://munin-monitoring.org/ticket/1123 but thought I would post here also so others don't get stumped like me.
+Just filed a bug repot at munin: ~http://munin-monitoring.org/ticket/1123~ but thought I would post here also so others don't get stumped like me.
 
 Using such plugins like: https://github.com/kjellm/munin-mysql/
 allows you to monitor multiple mysql instances. Your plugin name looks like: mysql_foo
@@ -52,4 +52,4 @@ apk add --no-cache perl-dbi perl-cache-cache perl-ipc-sharelite perl-dbd-mysql
 
 ## no (DBI connect('mysql;mysql_connect_timeout=5','root',...) failed: Access denied for user
 
-See http://www.mbrando.com/2007/08/06/how-to-get-your-mysql-munin-graphs-working/
+See https://www.mbrando.com/2007/08/06/how-to-get-your-mysql-munin-graphs-working/
